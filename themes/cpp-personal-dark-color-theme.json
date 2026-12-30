@@ -1,0 +1,306 @@
+{
+  "name": "C++ Personal Dark",
+  "type": "dark",
+  "semanticHighlighting": true,
+  "colors": {
+    "editor.background": "#1F1F1F",
+    "editor.foreground": "#CCCCCC",
+    "editorInlayHint.foreground": "#5A5A5A",
+    "editorInlayHint.background": "#00000000",
+    "editorInlayHint.parameterForeground": "#5A5A5A",
+    "editorInlayHint.parameterBackground": "#00000000",
+    "editorInlayHint.typeForeground": "#5A5A5A",
+    "editorInlayHint.typeBackground": "#00000000"
+  },
+  "tokenColors": [
+    {
+      "name": "Base: Functions",
+      "scope": [
+        "entity.name.function",
+        "support.function"
+      ],
+      "settings": {
+        "foreground": "#DCDCAA"
+      }
+    },
+    {
+      "name": "Base: Control keywords",
+      "scope": [
+        "keyword.control",
+        "source.cpp keyword.operator.new",
+        "keyword.operator.delete",
+        "keyword.other.using",
+        "keyword.other.operator"
+      ],
+      "settings": {
+        "foreground": "#C586C0"
+      }
+    },
+    {
+      "name": "Base: Keywords and storage",
+      "scope": [
+        "keyword",
+        "storage.modifier"
+      ],
+      "settings": {
+        "foreground": "#569CD6"
+      }
+    },
+    {
+      "name": "Base: Constants",
+      "scope": [
+        "constant.language",
+        "variable.language"
+      ],
+      "settings": {
+        "foreground": "#569CD6"
+      }
+    },
+    {
+      "name": "Comments (italic dark gray)",
+      "scope": [
+        "comment",
+        "comment.line",
+        "comment.block",
+        "comment.line.double-slash.cpp",
+        "comment.block.cpp"
+      ],
+      "settings": {
+        "foreground": "#6E6E6E",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Preprocessor (#pragma)",
+      "scope": [
+        "meta.preprocessor.pragma.cpp",
+        "keyword.control.directive.pragma.cpp",
+        "keyword.control.directive.pragma.pragma-mark.cpp",
+        "entity.other.attribute-name.pragma.preprocessor.cpp",
+        "entity.name.tag.pragma-mark.cpp"
+      ],
+      "settings": {
+        "foreground": "#A8A8A8",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Preprocessor conditionals",
+      "scope": [
+        "keyword.control.directive.conditional",
+        "keyword.control.directive.elif",
+        "keyword.control.directive.else",
+        "keyword.control.directive.endif",
+        "meta.preprocessor.conditional"
+      ],
+      "settings": {
+        "foreground": "#A8A8A8",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Bitwise shift operators",
+      "scope": [
+        "keyword.operator.bitwise.shift.cpp",
+        "keyword.operator.bitwise.shift"
+      ],
+      "settings": {
+        "foreground": "#FFFFFF",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Overloaded operators",
+      "scope": [
+        "entity.name.function.operator.cpp",
+        "entity.name.function.operator.member.cpp",
+        "entity.name.function.operator.c",
+        "entity.name.function.operator.member.c",
+        "entity.name.function.operator.cuda",
+        "entity.name.function.operator.member.cuda"
+      ],
+      "settings": {
+        "foreground": "#FFFFFF",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "std::cout identifier",
+      "scope": [
+        "variable.other.unknown.cout.cpp"
+      ],
+      "settings": {
+        "foreground": "#FFFFFF",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Scope resolution prefix",
+      "scope": [
+        "entity.name.scope-resolution"
+      ],
+      "settings": {
+        "foreground": "#C8F5E0",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Access modifiers (public/private/protected)",
+      "scope": [
+        "storage.modifier.access.cpp",
+        "storage.type.modifier.access.cpp",
+        "storage.modifier.access.cs",
+        "storage.modifier.access.java",
+        "storage.modifier.access",
+        "storage.type.modifier.access"
+      ],
+      "settings": {
+        "foreground": "#5A5A5A",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Template keyword",
+      "scope": [
+        "storage.type.template.cpp",
+        "keyword.control.template.cpp",
+        "storage.type.template",
+        "keyword.control.template"
+      ],
+      "settings": {
+        "foreground": "#5A3A8A",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Built-in types (int/char/long/double/float)",
+      "scope": [
+        "storage.type.built-in.cpp",
+        "storage.type.primitive.cpp",
+        "storage.type.builtin.cpp",
+        "storage.type.built-in",
+        "storage.type.primitive"
+      ],
+      "settings": {
+        "foreground": "#4090e1",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Class keyword",
+      "scope": [
+        "storage.type.class.cpp",
+        "keyword.declaration.class.cpp",
+        "storage.type.class",
+        "keyword.declaration.class"
+      ],
+      "settings": {
+        "foreground": "#9FD0E8",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Function parameters",
+      "scope": [
+        "variable.parameter.cpp",
+        "variable.parameter.function.cpp",
+        "variable.parameter"
+      ],
+      "settings": {
+        "foreground": "#909090",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Block braces {}",
+      "scope": [
+        "punctuation.section.block.cpp",
+        "punctuation.definition.block.cpp",
+        "punctuation.section.block",
+        "punctuation.definition.block"
+      ],
+      "settings": {
+        "foreground": "#C0C0C0",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Variables",
+      "scope": [
+        "variable.other.cpp",
+        "variable.other.object.cpp",
+        "variable.cpp",
+        "variable.other"
+      ],
+      "settings": {
+        "foreground": "#B8D4EC",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Strings",
+      "scope": [
+        "string.quoted.double.cpp",
+        "string.quoted.double",
+        "string.quoted"
+      ],
+      "settings": {
+        "foreground": "#f7bee0",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Namespaces and :: accessor",
+      "scope": [
+        "entity.name.namespace.cpp",
+        "namespace.cpp",
+        "entity.name.namespace",
+        "punctuation.accessor.cpp",
+        "punctuation.accessor",
+        "punctuation.separator.cpp",
+        "punctuation.separator"
+      ],
+      "settings": {
+        "foreground": "#C8F5E0",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Type names",
+      "scope": [
+        "entity.name.type.cpp",
+        "entity.name.type",
+        "storage.type.cpp",
+        "storage.type"
+      ],
+      "settings": {
+        "foreground": "#E0E0E0",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Python f-string placeholder",
+      "scope": [
+        "constant.character.format.placeholder.other.python"
+      ],
+      "settings": {
+        "foreground": "#d7d6d6",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Numeric literals",
+      "scope": [
+        "constant.numeric.cpp",
+        "constant.numeric",
+        "constant.numeric.decimal",
+        "constant.numeric.integer",
+        "constant.numeric.float"
+      ],
+      "settings": {
+        "foreground": "#C8F5E0",
+        "fontStyle": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "cpp-personal-dark-theme",
+  "displayName": "C++ Personal Dark Theme",
+  "description": "Custom VS Code dark color theme tuned for C++ and Python, based on Dark Modern.",
+  "version": "1.0.0",
+  "publisher": "illusion-countdown",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Illusion-Countdown/vscode-cpp-dark-theme.git"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "C++ Personal Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/cpp-personal-dark-color-theme.json"
+      }
+    ]
+  }
+}
